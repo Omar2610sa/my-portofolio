@@ -15,6 +15,14 @@ export default function Projects() {
             gitHub: "https://github.com/Omar2610sa/resturant-Proj"
         },
         {
+            title: t('projects.items.aqarrod.title'),
+            description: t('projects.items.aqarrod.description'),
+            image: "/assets/Projects/aqaaqrod.png",
+            tags: ["Next 16", "Typescript", "Tailwind",  "ShadCn", "REST APIs", "i18n", "React hook", "Yup", "Feature-based (Modular) Architecture"],
+            liveUrl: "https://aqaarroad-t2.vercel.app/",
+            gitHub: "https://github.com/AfaaqWare/R9-AqaarRoad-T2"
+        },
+        {
             title: t('projects.items.luxary.title'),
             description: t('projects.items.luxary.description'),
             image: "/assets/Projects/Screenshot YUMII.png",

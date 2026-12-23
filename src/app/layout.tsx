@@ -6,7 +6,6 @@ import { Poppins, Geist } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar/Navbar";
 import { cn } from "@/lib/utils";
-import Footer from "@/sections/Footer/Footer";
 import Loader from "@/components/Loader/Loader";
 import ScrollToTop from "@/components/ScroolToTop/ScrollTop";
 import { Suspense } from "react";
@@ -54,7 +53,6 @@ export default function RootLayout({
             <Suspense fallback={null}>
               {children}
             </Suspense>
-            <Footer />
             <ScrollToTop />
           </>
         )}

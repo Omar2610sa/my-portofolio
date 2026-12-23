@@ -1,7 +1,9 @@
 import AnimationLayout from "@/components/Layout/AnimationLayout";
+import SnowfallSections from "@/components/Layout/SnowfallSections";
 import About from "@/sections/About/About";
 import Contact from "@/sections/Contact/Contact";
 import Experience from "@/sections/Experience/Experience";
+import Footer from "@/sections/Footer/Footer";
 import Hero from "@/sections/Hero/Hero";
 import Info from "@/sections/Info/Info";
 import Projects from "@/sections/Projects/Projects";
@@ -17,20 +19,16 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <AnimationLayout>
-      {/* Hero Section */}
       <Hero />
-      {/* About Secton */}
-      <About />
-      {/* Info Secton */}
-      <Info />
-      {/* Skills Secton */}
-      <Skills />
-      {/* Projects Secton */}
-      <Projects />
-      {/* Experience Secton */}
-      <Experience />
-      {/* Contact Secton */}
-      <Contact />
+      <SnowfallSections>
+          <About />
+          <Info />
+          <Skills />
+          <Projects />
+          <Experience />
+          <Contact />
+          <Footer />
+      </SnowfallSections>
     </AnimationLayout>
   );
 }

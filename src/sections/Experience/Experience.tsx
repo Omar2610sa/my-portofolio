@@ -4,11 +4,19 @@ import { useTranslation } from 'react-i18next';
 
 const experiences = [
     {
+        roleKey: 'experience.items.5.role',
+        companyKey: 'experience.items.5.company',
+        descriptionKey: 'experience.items.5.description',
+        periodKey: 'experience.items.5.period',
+        techKeys: ['experience.items.5.tech.0', 'experience.items.5.tech.1', 'experience.items.5.tech.2', 'experience.items.5.tech.3', 'experience.items.5.tech.4','experience.items.5.tech.5','experience.items.5.tech.6','experience.items.5.tech.7'],
+        fade: 'flip-right',
+    },
+    {
         roleKey: 'experience.items.0.role',
         companyKey: 'experience.items.0.company',
         descriptionKey: 'experience.items.0.description',
         periodKey: 'experience.items.0.period',
-        techKeys: ['experience.items.0.tech.0', 'experience.items.0.tech.1', 'experience.items.0.tech.2', 'experience.items.0.tech.3', 'experience.items.0.tech.4'],
+        techKeys: ['experience.items.0.tech.0', 'experience.items.0.tech.1', 'experience.items.0.tech.2', 'experience.items.0.tech.3', 'experience.items.0.tech.4','experience.items.0.tech.5','experience.items.0.tech.6','experience.items.0.tech.7'],
         fade: 'flip-left',
     },
     {

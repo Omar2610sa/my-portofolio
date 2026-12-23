@@ -66,12 +66,16 @@
         "title": "Mazzaq",
         "description": "Mazzaq is a recipe discovery and management app that allows users to browse, search, and explore recipes, with a dashboard for managing recipes."
       },
+      "aqarrod": {
+        "title": "Aqar Rood Platform",
+        "description": "Aqar Rood is a comprehensive digital platform that aims to redefine the way real estate is searched for and invested in, by offering a seamless user experience along with options to buy, rent, and explore projects."
+      },
       "eraf": {
         "title": "Eraf Landing page",
         "description": "A modern home healthcare platform providing trusted medical and patient care services with a seamless and user-friendly experience."
       },
       "luxary": {
-                "title": "YUMEII E-Commerce",
+        "title": "YUMEII E-Commerce",
         "description": "A modern luxury e-commerce platform offering high-end products and an exceptional shopping experience."
       },
       "admin": {
@@ -141,7 +145,26 @@
           "React.js",
           "TypeScript",
           "Zod",
+          "Faramer motion",
+          "i18next",
+          "Zod",
           "Tanstack Query"
+        ]
+      },
+      "5": {
+  "role": "Front-End Developer",
+  "company": "Afaaq Ware",
+  "description": "Building Aqar Rood, a real-estate platform with property listings, project pages, and user dashboards, using Next.js and modern front-end technologies.",
+  "period": "DEC 2026 - Present",
+        "tech": [
+          "Next.js",
+          "React.js",
+          "TypeScript",
+          "Shadcn UI",
+          "React hook form",
+          "Formik",
+          "Yup",
+          "Axios Api"
         ]
       },
       "1": {
@@ -173,8 +196,9 @@
         "tech": [
           "React.js",
           "SEO",
-          "Communication",
-          "Sales"
+          "Salla E-commerce",
+          "Front-end fundementals",
+          "Communication"
         ]
       },
       "4": {

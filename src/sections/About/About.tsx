@@ -1,13 +1,13 @@
 'use client';
 
-import { Code2, Layers, Zap } from 'lucide-react'
+import { Code2, Layers, SnowflakeIcon, Zap } from 'lucide-react'
 import { AnimatePresence, motion } from 'framer-motion';
 import { useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 
 export default function AboutSection() {
     const { t } = useTranslation()
-    const roles = [t('about.typed.role1'),t('about.typed.role4'), t('about.typed.role2'), t('about.typed.role3')];
+    const roles = [t('about.typed.role1'), t('about.typed.role4'), t('about.typed.role2'), t('about.typed.role3')];
     const [currentRole, setCurrentRole] = useState(0);
 
     useEffect(() => {
@@ -44,7 +44,7 @@ export default function AboutSection() {
             <div className="relative z-10 w-[90%] max-w-3xl mx-auto">
 
                 {/* Header */}
-                <div data-aos="fade-up"  className="flex flex-col items-center justify-center text-center space-y-6 mb-16">
+                <div data-aos="fade-up" className="flex flex-col items-center justify-center text-center space-y-6 mb-16">
                     <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 text-primary text-md border border-border">
                         {t('about.badge')}
                     </span>
@@ -72,7 +72,7 @@ export default function AboutSection() {
                 </div>
 
                 {/* Feature Cards */}
-                <div data-aos="fade-down"  className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+                <div data-aos="fade-down" className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
                     {features.map((feature) => {
                         const Icon = feature.icon
                         return (
@@ -92,6 +92,10 @@ export default function AboutSection() {
                     })}
                 </div>
 
+            </div>
+            <div className='absolute w-full px-10 bottom-5 sm:bottom-12 flex justify-between items-center'>
+                <SnowflakeIcon className='size-10 sm:size-15 animate-bounce   ' />
+                <SnowflakeIcon className='size-10 sm:size-15 animate-bounce   ' />
             </div>
         </section>
     );

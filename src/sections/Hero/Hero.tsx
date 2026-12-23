@@ -2,10 +2,10 @@
 
 import { useEffect, useRef } from 'react';
 import Typed from 'typed.js';
-import DotGrid from '@/components/Hero/Background'
+import PixelSnow from '@/components/Hero/PixelSnow'
 import LinkButton from '@/components/Ui/LinkButton'
 import { ArrowRight } from 'lucide-react'
-import logo from "../../../public/assets/5807884988358266879.jpg"
+import logo from "../../../public/assets/photoWinter.jpg"
 import Image from 'next/image'
 import { useTranslation } from 'react-i18next';
 
@@ -37,19 +37,18 @@ export default function Hero() {
     return (
         <section id='home' className='relative min-h-screen overflow-hidden flex items-center pt-30 py-10'>
             <div className='absolute top-1/4 left-1/3 -translate-x-1/2 w-80 h-60 rounded-full blur-3xl bg-primary/10' />
-
-            {/* Background */}
-            <div className='absolute inset-0'>
-                <DotGrid
-                    dotSize={5}
-                    gap={12}
-                    baseColor="#SF293A"
-                    activeColor="#DDAA33"
-                    proximity={120}
-                    shockRadius={250}
-                    shockStrength={5}
-                    resistance={750}
-                    returnDuration={1.5}
+            {/* Pixel snow background */}
+            <div className='absolute inset-0 z-0'>
+                <PixelSnow
+                    color='#ffffff'
+                    variant='snowflake'
+                    density={0.38}
+                    speed={0.65}
+                    wind={-0.2}
+                    flakeSize={0.7}
+                    pixelSize={2}
+                    glow={0.5}
+                    mouseInteraction={false}
                 />
             </div>
 
@@ -83,7 +82,7 @@ export default function Hero() {
                         <Image
                             src={logo}
                             alt="Omar"
-                            className='rounded-full object-cover z-20'
+                            className='rounded-full object-cover  z-20'
                             fill
                         />
                     </div>
