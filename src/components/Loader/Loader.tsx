@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import Logo from '../Navbar/Logo';
+import Snowfall from 'react-snowfall';
 
 export default function Loader() {
     const [isLoading, setIsLoading] = useState(true);
@@ -39,6 +40,7 @@ export default function Loader() {
                     exit={{ opacity: 0 }}
                     transition={{ duration: 0.5, delay: 1.5 }}
                 >
+                    <Snowfall />
                     {/* Logo */}
                     <motion.div
                         initial={{ scale: 0.8, opacity: 0 }}
@@ -64,14 +66,14 @@ export default function Loader() {
                     </div>
 
                     {/* Percentage */}
-                    <motion.p
+                    {/* <motion.p
                         className="mt-4 text-sm text-gray-400"
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         transition={{ delay: 0.3 }}
                     >
                         {Math.round(progress)}%
-                    </motion.p>
+                    </motion.p> */}
                 </motion.div>
             )}
         </>
