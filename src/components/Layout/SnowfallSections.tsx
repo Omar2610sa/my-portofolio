@@ -8,7 +8,6 @@ export default function SnowfallSections({ children }: { children: ReactNode }) 
     <div className="relative">
       <Snowfall
         color="#ffffff"
-        snowflakeCount={120}
         speed={[0.5, 1.5]}
         wind={[-0.3, 0.3]}
         style={{
