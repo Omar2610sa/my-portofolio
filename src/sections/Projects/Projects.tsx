@@ -20,6 +20,7 @@ export default function Projects() {
             image: "/assets/Projects/aqaaqrod.png",
             tags: ["Next 16", "Typescript", "Tailwind",  "ShadCn", "REST APIs", "i18n", "React hook", "Yup", "Feature-based (Modular) Architecture"],
             liveUrl: "https://aqaarroad-t2.vercel.app/",
+            label: t("projects.items.aqarrod.label"),
             gitHub: "https://github.com/AfaaqWare/R9-AqaarRoad-T2"
         },
         {
