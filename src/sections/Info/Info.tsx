@@ -2,7 +2,7 @@
 
 import { useInView } from 'react-intersection-observer';
 import CountUp from 'react-countup';
-import { Users2Icon, Code2Icon, Zap, Award } from "lucide-react"
+import { Users2Icon, Code2Icon, Zap, Award, Snowflake } from "lucide-react"
 
 import { useTranslation } from 'react-i18next';
 
@@ -72,6 +72,8 @@ export default function InfoSection() {
                     })}
                 </div>
             </div>
+            <Snowflake className='absolute -top-3 left-0 size-35 sm:size-45 text-primary/20 -z-10'/>
+            <Snowflake className='absolute -bottom-3 right-0 size-30 sm:size-40 rotate-45 text-primary/20'/>
         </section>
     )
 }
